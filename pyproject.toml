@@ -1,0 +1,6 @@
+[project]
+name = "industrial-ai-assistant"
+version = "1.0.0"
+requires-python = ">=3.12,<3.14"
+dependencies = ["gradio>=6,<7", "openai>=2,<4", "python-dotenv>=1,<2"]
+
